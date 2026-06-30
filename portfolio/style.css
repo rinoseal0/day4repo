@@ -1,0 +1,56 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    background: black;
+    color: white;
+    padding: 10px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 30px;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.box {
+    border: 1px solid black;
+    padding: 15px;
+    width: 30%;
+}
+
+/* Lists */
+.list {
+    padding: 20px;
+}
+
+/* Form */
+form {
+    padding: 20px;
+}
